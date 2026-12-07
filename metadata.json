@@ -1,0 +1,6 @@
+{
+  "name": "CleanCity AI",
+  "description": "Smart Sweeper Management System for municipal authorities, supervisors, and sanitation workers.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
